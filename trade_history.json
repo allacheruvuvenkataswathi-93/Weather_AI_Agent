@@ -1,0 +1,114 @@
+[
+    {
+        "city": "London",
+        "prediction": "No Rain Expected",
+        "decision": "SELL",
+        "confidence": 60,
+        "bet_size": 20.0
+    },
+    {
+        "city": "Mumbai",
+        "prediction": "Rain Expected",
+        "decision": "BUY",
+        "confidence": 100,
+        "bet_size": 100.0
+    },
+    {
+        "city": "London",
+        "prediction": "No Rain Expected",
+        "decision": "SELL",
+        "confidence": 60,
+        "bet_size": 20.0
+    },
+    {
+        "city": "New York",
+        "prediction": "No Rain Expected",
+        "decision": "SELL",
+        "confidence": 30,
+        "bet_size": 0
+    },
+    {
+        "city": "Tokyo",
+        "prediction": "Rain Expected",
+        "decision": "BUY",
+        "confidence": 70,
+        "bet_size": 40.0
+    },
+    {
+        "city": "Sydney",
+        "prediction": "Rain Expected",
+        "decision": "BUY",
+        "confidence": 100,
+        "bet_size": 100.0
+    },
+    {
+        "city": "Mumbai",
+        "prediction": "Rain Expected",
+        "decision": "BUY",
+        "confidence": 100,
+        "bet_size": 100.0
+    },
+    {
+        "city": "London",
+        "prediction": "No Rain Expected",
+        "decision": "SELL",
+        "confidence": 60,
+        "bet_size": 20.0
+    },
+    {
+        "city": "New York",
+        "prediction": "No Rain Expected",
+        "decision": "SELL",
+        "confidence": 30,
+        "bet_size": 0
+    },
+    {
+        "city": "Tokyo",
+        "prediction": "Rain Expected",
+        "decision": "BUY",
+        "confidence": 70,
+        "bet_size": 40.0
+    },
+    {
+        "city": "Sydney",
+        "prediction": "Rain Expected",
+        "decision": "BUY",
+        "confidence": 100,
+        "bet_size": 100.0
+    },
+    {
+        "city": "Mumbai",
+        "prediction": "Rain Expected",
+        "decision": "BUY",
+        "confidence": 100,
+        "bet_size": 100.0
+    },
+    {
+        "city": "London",
+        "prediction": "No Rain Expected",
+        "decision": "SELL",
+        "confidence": 60,
+        "bet_size": 20.0
+    },
+    {
+        "city": "New York",
+        "prediction": "No Rain Expected",
+        "decision": "SELL",
+        "confidence": 30,
+        "bet_size": 0
+    },
+    {
+        "city": "Tokyo",
+        "prediction": "Rain Expected",
+        "decision": "BUY",
+        "confidence": 70,
+        "bet_size": 40.0
+    },
+    {
+        "city": "Sydney",
+        "prediction": "Rain Expected",
+        "decision": "BUY",
+        "confidence": 100,
+        "bet_size": 100.0
+    }
+]
